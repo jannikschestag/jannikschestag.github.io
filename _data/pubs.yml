@@ -146,7 +146,7 @@
   summary_lay_german: >-
     Auf Evolutionsbäumen ist die Auswahl von Arten, die möglichst viel Evolutionsgeschichte bewahren, überraschend einfach: Wenn man wiederholt die Art auswählt, die am meisten zusätzliche Vielfalt beiträgt, erhält man eine optimale Lösung. Diese Arbeit zeigt, dass diese einfache Strategie auch auf bestimmten evolutionären Netzwerken funktioniert, die eine biologische Annahme über den zeitlichen Verlauf der Evolution erfüllen, während bereits etwas komplexere Netzwerke das Problem wieder rechnerisch schwierig machen.
   abstract: >
-    Phylogenetic diversity (PD) measures the amount of evolutionary history represented by a set of species. On phylogenetic trees, a set of \(k\) species maximizing PD can be found greedily. Although networks allow modeling reticulate events, this greedy property gets lost, once we generalize PD from trees to networks. We show that it is recovered on ultrametric level-\(1\) networks. Ultrametric networks are a common under the molecular-clock hypothesis, while level-\(1\) networks form a fundamental class of networks with low complexity of local structures. We further show, that our greedy algorithm can probably not be extended to ultrametric tree-child networks, by proving strong \NP-hardness for this case.
+    Phylogenetic diversity (PD) measures the amount of evolutionary history represented by a set of species. On phylogenetic trees, a set of \(k\) species maximizing PD can be found greedily. Although networks allow modeling reticulate events, this greedy property gets lost, once we generalize PD from trees to networks. We show that it is recovered on ultrametric level-\(1\) networks. Ultrametric networks are common under the molecular-clock hypothesis, while level-\(1\) networks form a fundamental class of networks with low complexity of local structures. We further show that our greedy algorithm can probably not be extended to ultrametric tree-child networks, by proving strong NP-hardness for this case.
   bibtex: >
     @inproceedings{schestag2027ultrametric,
       title = {{Ultrametric Network Phylogenetic Diversity and the Greedy Algorithm}},
@@ -199,8 +199,8 @@
     }
 
 - title: On the Parameterized Complexity of Overlapping Edge-Colored Hypergraph Clustering
-  published: false
-  release-date: 2026-12-31
+  published: true
+  release-date: 2026-02-19
   first-publication: 2026
   authors:
     - first: Robert
@@ -209,14 +209,14 @@
       last: Schestag
     - first: Frank
       last: Sommer
-  type: null
-  journal: null
+  type: conference
+  journal: Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027)
   volume: null
   issue: null
   pages: null
   note: null
-  conference: null
-  conference-year: null
+  conference: AAAI
+  conference-year: 2027
   doi-identifier: null
   doi-url: null
   preprint-server: null
@@ -231,7 +231,14 @@
     Wenn Objekte anhand ihrer Beziehungen in Gruppen eingeteilt werden, ist es häufig sinnvoll, dass ein Objekt mehreren Gruppen angehören darf, beispielsweise ein Forscher, der in verschiedenen Wissenschaftsgebieten arbeitet, oder eine Zutat, die in unterschiedlichen Landesküchen verwendet wird. Diese Arbeit untersucht, wie schwierig es ist, solche überlappenden Gruppen zu bestimmen, und identifiziert sowohl Bedingungen, unter denen effiziente Algorithmen möglich sind, als auch Fälle, die rechnerisch schwierig bleiben.
   abstract: >
     In the classical Edge-Colored Hypergraph Clustering (CHC) problem, the input is an edge-colored hypergraph whose colors represent different interaction types. Given an assignment of one color to each vertex, a hyperedge \(e\) is satisfied if every vertex of \(e\) receives the color of \(e\). The objective is to find an assignment that maximizes the number of satisfied hyperedges. However, restricting every vertex to a single color rules out overlapping clusters, which arise naturally in applications. To capture such overlaps, Crane et al. [WSDM '24] recently introduced three extensions of CHC where a vertex may receive several colors. In Local CHC, every vertex may receive up to \(b\) colors; in Global CHC, every vertex receives at least one color and a global budget of \(b\) additional colors may be assigned; and in Robust CHC, at most \(b\) joker vertices receive all colors, while every other vertex receives exactly one color. Each variant contains CHC as a special case and is therefore NP-hard. Crane et al. also initiated the study of the parameterized complexity of these problems, which we significantly extend. Our key parameterizations include the target number \(z\) of satisfied hyperedges, its dual-the number \(t\) of erroneous hyperedges-and parameters capturing the distribution of colors among the hyperedges. On the algorithmic side, we obtain several fixed-parameter tractability results and polynomial kernels. In particular, we show that Robust CHC is fixed-parameter tractable when parameterized by \(t+r\), where \(r\) is the maximum hyperedge size. We complement these algorithms with W[1]-hardness and NP-hardness results that delineate the limits of tractability. In particular, Global CHC and Robust CHC remain NP-hard on graphs (\(r=2\)) with only two colors.
-  bibtex: null
+  bibtex: >
+    @inproceedings{bredereck2027parameterized,
+      title = {{On the Parameterized Complexity of Overlapping Edge-Colored Hypergraph Clustering}},
+      author = {Robert Bredereck and Jannik Schestag and Frank Sommer},
+      booktitle = {Proceedings of the 41st Conference on Artificial Intelligence (AAAI 2027)},
+      publisher = {AAAI Press},
+      year = {2027}
+    }
     
 - title: Orienting and Reorienting Into Galled and Reticulation-Visible Networks
   published: false
@@ -341,7 +348,7 @@
   summary_lay_german: >-
     Evolutionäre Netzwerke werden manchmal rekonstruiert, ohne dass die Verbindungen eine Richtung haben. Um ein solches Netzwerk als Evolutionsgeschichte interpretieren zu können, muss jedoch festgelegt werden, in welche Richtung die einzelnen Verbindungen verlaufen. Diese Arbeit zeigt, wie sich geeignete Richtungen deutlich schneller bestimmen lassen, wenn der komplizierte Kern des Netzwerks klein ist, und behandelt dabei die wichtigsten Klassen evolutionärer Netzwerke.
   abstract: >
-    The problem of orienting an unrooted network to obtain a specific class of rooted phylogenetic networks is known to be NP-hard in many cases. In this paper, we introduce two algorithmic frameworks that yield significantly improved fixed-parameter tractable (FPT) algorithms parameterized by the network level \(\ell\). Our first main contribution shows that for several prominent network classes, the core algorithmic difficulty lies in finding a directed spanning tree on the network's undirected generator. By enumerating these spanning trees in \(\mathcal{O}(5.3334^\ell + \ell)\) time and orienting all remaining edges in polynomial time, we solve the orientation problem in \(\mathcal{O}(5.3334^\ell \cdot n)\) time for tree-based networks and in \(\mathcal{O}(5.3334^\ell \cdot n^2)\) time for orchards, where \(n\) is the number of vertices of the graph. Extending this approach with further branching yields \(\mathcal{O}(10.6667^\ell \cdot n^2)\)-time algorithms for tree-child and normal networks. Our second technique bypasses spanning trees by directly guessing the placement of reticulations on the generator. This framework provides \(\mathcal{O}(12.2071^\ell \cdot n^2)\)-time algorithms for temporal, reticulation-visible, and tree-sibling networks. Finally, we demonstrate the versatility of the reticulation-guessing framework by showing that even computing an orientation with minimum scanwidth is single-exponential FPT with respect to the level. Together, these results significantly improve the best-known running times for phylogenetic network orientation.
+    The problem of orienting an unrooted phylogenetic network to obtain a rooted network belonging to a specific network class is NP-hard in many cases. In this paper, we introduce two algorithmic frameworks that yield significantly improved fixed-parameter tractable (FPT) algorithms parameterized by the network level \(\ell\). We show that, for several prominent network classes, the core algorithmic difficulty lies in finding a directed spanning tree of the network's unrooted generator. By enumerating these spanning trees in \(\mathcal{O}(5.3334^\ell)\) time and orienting all remaining edges in polynomial time, we solve the orientation problem in \(\mathcal{O}(5.3334^\ell \cdot n)\) time for tree-based networks and in \(\mathcal{O}(5.3334^\ell \cdot n^2)\) time for orchards, where \(n\) is the number of vertices of the network. Extending this approach with further branching yields $\mathcal{O}(10.6667^\ell \cdot n^2)$-time algorithms for tree-child and normal networks. Our second technique bypasses spanning trees by directly guessing the placement of reticulations on the generator. This framework provides \(\mathcal{O}(12.2071^\ell \cdot n^2)\)-time algorithms for temporal, reticulation-visible, and tree-sibling networks. We further demonstrate the versatility of the reticulation guessing framework by showing that even computing an orientation with minimum scanwidth is single-exponential FPT with respect to the level.
   bibtex: >
     @inproceedings{Schestag2026Orienting,
       title = {{Orienting Unrooted Binary Networks Faster: Focus on the Generator}},
@@ -445,6 +452,7 @@
       author = {Holtgrefe, Niels and Schestag, Jannik and Zeh, Norbert},
       booktitle = {Proceedings of the 17th Latin American Theoretical Informatics Symposium (LATIN 2026)},
       organization = {Springer},
+      volume = {16770},
       year = {2026}
     }
     
@@ -614,14 +622,14 @@
     last: Weller
   type: conference
   journal: Proceedings of the 21st International Symposium on Parameterized and Exact Computation (IPEC 2026)
-  volume: null
+  volume: 398
   issue: null
-  pages: null
+  pages: 4:1--4:18
   note: null
   conference: IPEC
   conference-year: 2026
-  doi-identifier: null
-  doi-url: null
+  doi-identifier: 10.4230/LIPIcs.IPEC.2026.4
+  doi-url: https://doi.org/10.4230/LIPIcs.WABI.2025.15
   preprint-server: arXiv
   preprint-identifier: 2604.27745
   preprint-url: https://arxiv.org/abs/2604.27745
@@ -642,8 +650,11 @@
       title = {{Average-Tree Phylogenetic Diversity Parameterized by Scanwidth and Invisibility}},
       author = {van Iersel, Leo and Jones, Mark and Schestag, Jannik and Scornavacca, Celine and Weller, Mathias},
       booktitle = {Proceedings of the 21st International Symposium on Parameterized and Exact Computation (IPEC 2026)},
+      pages = {4:1--4:18},
       year = {2026},
-      organization = {Schloss-Dagstuhl-Leibniz Zentrum f{\"u}r Informatik}
+      volume = {398},
+      organization = {Schloss-Dagstuhl-Leibniz Zentrum f{\"u}r Informatik},
+      doi = {10.4230/LIPIcs.IPEC.2026.4}
     }
 
 - title: Phylogenetic Network Diversity Parameterized by Reticulation Number and Beyond
