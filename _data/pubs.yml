@@ -134,9 +134,9 @@
   conference-year: 2027
   doi-identifier: null
   doi-url: null
-  preprint-server: null
-  preprint-identifier: null
-  preprint-url: null
+  preprint-server: arXiv
+  preprint-identifier: 2612.04446
+  preprint-url: https://arxiv.org/abs/2612.04446
   software-url: null
   topics:
     - Phylogenetic Diversity
