@@ -1,3 +1,79 @@
+- title: Orienting and Reorienting Into Galled and Reticulation-Visible Networks
+  published: false
+  release-date: 2027-12-31
+  first-publication: 2027
+  authors:
+    - first: Kaari
+      last: Landry
+    - first: Jannik
+      last: Schestag
+    - first: Mathias
+      last: Weller
+    - first: Norbert
+      last: Zeh
+  type: null
+  journal: null
+  volume: null
+  issue: null
+  pages: null
+  note: null
+  conference: null
+  conference-year: null
+  doi-identifier: null
+  doi-url: null
+  preprint-server: null
+  preprint-identifier: null
+  preprint-url: null
+  software-url: null
+  topics:
+    - Orientation
+    - Phylogenetic Networks
+  summary_lay: >-
+    Evolutionary networks are sometimes reconstructed without directions on their connections, or with directions that may be incorrect, making it necessary to determine or correct them before the networks can represent meaningful evolutionary histories. This paper investigates when such directions can be found or corrected efficiently, developing fast algorithms for certain network structures while showing that the task becomes computationally difficult for others.
+  summary_lay_german: >-
+    Evolutionäre Netzwerke werden manchmal ohne Richtungen ihrer Verbindungen rekonstruiert oder enthalten möglicherweise falsch gerichtete Verbindungen, sodass diese zunächst bestimmt oder korrigiert werden müssen, um eine sinnvolle Evolutionsgeschichte darzustellen. Diese Arbeit untersucht, wann sich solche Richtungen effizient bestimmen oder korrigieren lassen, entwickelt schnelle Algorithmen für bestimmte Netzwerkstrukturen und zeigt, dass die Aufgabe für andere Strukturen rechnerisch schwierig wird.
+  abstract: >
+    Many methods for reconstructing phylogenetic networks first infer an undirected network skeleton, which subsequently requires orienting its edges to obtain a meaningful evolutionary history. Motivated by this setting, the problem of orienting an undirected graph into a class of phylogenetic networks has recently received considerable attention, with hardness results known for many of the most important network classes. We introduce the Reorientation problem: Given a directed arc-weighted graph and a budget \(B\), determine whether arc reversals of total cost at most \(B\) suffice to transform the graph into a phylogenetic network belonging to a specified class. This models situations in which an inferred network is already directed but may contain a limited number of incorrect arc orientations. We study the computational complexity of this generalization of the Orientation problem. For binary galled networks of level \(\ell\), we show that a reorientation of cost at most \(B\) can be found in \(\mathcal{O}(|V|^2 \log(\ell))\) time. In contrast, we prove that extending this result to more general network classes is unlikely and thereby resolve an open question in the literature: The Orientation problem is NP-hard already for binary reticulation-visible networks and for galled networks of maximum degree 5. Finally, we develop fixed-parameter tractable algorithms for Reorientation parameterized by the treewidth of the underlying graph. Together, these results establish a sharper complexity landscape for the Orientation and Reorientation problem in phylogenetic networks.
+  bibtex: null
+
+- title: The Computational Limits of Cost-Constrained EF1 Allocations
+  published: false
+  release-date: 2027-12-31
+  first-publication: 2027
+  authors:
+    - first: Matthias
+      last: Bentert
+    - first: Eva
+      last: Deltl
+    - first: Jannik
+      last: Schestag
+    - first: Frank
+      last: Sommer
+  type: null
+  journal: null
+  volume: null
+  issue: null
+  pages: null
+  note: null
+  conference: null
+  conference-year: null
+  doi-identifier: null
+  doi-url: null
+  preprint-server: null
+  preprint-identifier: null
+  preprint-url: null
+  software-url: null
+  topics:
+    - Parameterized Complexity
+    - Social Choice
+  summary_lay: >-
+    Still to come
+  summary_lay_german: >-
+    Still to come
+  abstract: >
+    Cost-efficient resource allocation and fair resource allocation are often studied separately, yet practical allocation systems typically require both. We initiate the study of their combination through the problem of finding minimum-cost allocations that are envy-free up to one item. Although EF1 is always attainable and efficiently computable in the classical cost-free setting, we show that the additional cost requirement makes the problem computationally intractable. We then analyze the problem's parameterized complexity and study combinations of natural parameters like the number of agents, the number of items, the budget, the number of different item types, and the maximum evaluation of any item by any agent. Our main results are a polynomial kernel for the number of items and W[1]-hardness for the number of different item types. The combination of all our results gives an almost complete characterization of which parameters admit polynomial kernels, fixed-parameter tractability, and containment in XP. For non-existent tractability results, we present matching lower bounds like W[1]-hardness and para-NP-completeness.
+  bibtex: null
+
 - title: From Undirected Phylogenetic Networks to Parsimonious Evolutionary Histories
   published: false
   release-date: 2026-12-31
@@ -173,9 +249,9 @@
   conference-year: 2027
   doi-identifier: null
   doi-url: null
-  preprint-server: null
-  preprint-identifier: null
-  preprint-url: null
+  preprint-server: arXiv
+  preprint-identifier: 2612.25691
+  preprint-url: http://arxiv.org/abs/2612.25691
   software-url: null
   topics:
     - Parameterized Complexity
@@ -195,7 +271,10 @@
       author = {Jannik Schestag},
       booktitle = {Proceedings of the 4th SIAM Conference on Applied and Computational Discrete Algorithms (ACDA 2027)},
       organization = {SIAM},
-      year = {2027}
+      year = {2027},
+      journal = {arXiv preprint},
+      archivePrefix = {arXiv},
+      eprint = {2612.25691}
     }
 
 - title: On the Parameterized Complexity of Overlapping Edge-Colored Hypergraph Clustering
@@ -239,82 +318,6 @@
       publisher = {AAAI Press},
       year = {2027}
     }
-    
-- title: Orienting and Reorienting Into Galled and Reticulation-Visible Networks
-  published: false
-  release-date: 2026-12-31
-  first-publication: 2026
-  authors:
-    - first: Kaari
-      last: Landry
-    - first: Jannik
-      last: Schestag
-    - first: Mathias
-      last: Weller
-    - first: Norbert
-      last: Zeh
-  type: null
-  journal: null
-  volume: null
-  issue: null
-  pages: null
-  note: null
-  conference: null
-  conference-year: null
-  doi-identifier: null
-  doi-url: null
-  preprint-server: null
-  preprint-identifier: null
-  preprint-url: null
-  software-url: null
-  topics:
-    - Orientation
-    - Phylogenetic Networks
-  summary_lay: >-
-    Evolutionary networks are sometimes reconstructed without directions on their connections, or with directions that may be incorrect, making it necessary to determine or correct them before the networks can represent meaningful evolutionary histories. This paper investigates when such directions can be found or corrected efficiently, developing fast algorithms for certain network structures while showing that the task becomes computationally difficult for others.
-  summary_lay_german: >-
-    Evolutionäre Netzwerke werden manchmal ohne Richtungen ihrer Verbindungen rekonstruiert oder enthalten möglicherweise falsch gerichtete Verbindungen, sodass diese zunächst bestimmt oder korrigiert werden müssen, um eine sinnvolle Evolutionsgeschichte darzustellen. Diese Arbeit untersucht, wann sich solche Richtungen effizient bestimmen oder korrigieren lassen, entwickelt schnelle Algorithmen für bestimmte Netzwerkstrukturen und zeigt, dass die Aufgabe für andere Strukturen rechnerisch schwierig wird.
-  abstract: >
-    Many methods for reconstructing phylogenetic networks first infer an undirected network skeleton, which subsequently requires orienting its edges to obtain a meaningful evolutionary history. Motivated by this setting, the problem of orienting an undirected graph into a class of phylogenetic networks has recently received considerable attention, with hardness results known for many of the most important network classes. We introduce the Reorientation problem: Given a directed arc-weighted graph and a budget \(B\), determine whether arc reversals of total cost at most \(B\) suffice to transform the graph into a phylogenetic network belonging to a specified class. This models situations in which an inferred network is already directed but may contain a limited number of incorrect arc orientations. We study the computational complexity of this generalization of the Orientation problem. For binary galled networks of level \(\ell\), we show that a reorientation of cost at most \(B\) can be found in \(\mathcal{O}(|V|^2 \log(\ell))\) time. In contrast, we prove that extending this result to more general network classes is unlikely and thereby resolve an open question in the literature: The Orientation problem is NP-hard already for binary reticulation-visible networks and for galled networks of maximum degree 5. Finally, we develop fixed-parameter tractable algorithms for Reorientation parameterized by the treewidth of the underlying graph. Together, these results establish a sharper complexity landscape for the Orientation and Reorientation problem in phylogenetic networks.
-  bibtex: null
-
-- title: The Computational Limits of Cost-Constrained EF1 Allocations
-  published: false
-  release-date: 2026-12-31
-  first-publication: 2026
-  authors:
-    - first: Matthias
-      last: Bentert
-    - first: Eva
-      last: Deltl
-    - first: Jannik
-      last: Schestag
-    - first: Frank
-      last: Sommer
-  type: null
-  journal: null
-  volume: null
-  issue: null
-  pages: null
-  note: null
-  conference: null
-  conference-year: null
-  doi-identifier: null
-  doi-url: null
-  preprint-server: null
-  preprint-identifier: null
-  preprint-url: null
-  software-url: null
-  topics:
-    - Parameterized Complexity
-    - Social Choice
-  summary_lay: >-
-    Still to come
-  summary_lay_german: >-
-    Still to come
-  abstract: >
-    Cost-efficient resource allocation and fair resource allocation are often studied separately, yet practical allocation systems typically require both. We initiate the study of their combination through the problem of finding minimum-cost allocations that are envy-free up to one item. Although EF1 is always attainable and efficiently computable in the classical cost-free setting, we show that the additional cost requirement makes the problem computationally intractable. We then analyze the problem's parameterized complexity and study combinations of natural parameters like the number of agents, the number of items, the budget, the number of different item types, and the maximum evaluation of any item by any agent. Our main results are a polynomial kernel for the number of items and W[1]-hardness for the number of different item types. The combination of all our results gives an almost complete characterization of which parameters admit polynomial kernels, fixed-parameter tractability, and containment in XP. For non-existent tractability results, we present matching lower bounds like W[1]-hardness and para-NP-completeness.
-  bibtex: null
 
 - title: "Orienting Unrooted Binary Networks Faster: Focus on the Generator"
   published: true
