@@ -74,52 +74,10 @@
     Cost-efficient resource allocation and fair resource allocation are often studied separately, yet practical allocation systems typically require both. We initiate the study of their combination through the problem of finding minimum-cost allocations that are envy-free up to one item. Although EF1 is always attainable and efficiently computable in the classical cost-free setting, we show that the additional cost requirement makes the problem computationally intractable. We then analyze the problem's parameterized complexity and study combinations of natural parameters like the number of agents, the number of items, the budget, the number of different item types, and the maximum evaluation of any item by any agent. Our main results are a polynomial kernel for the number of items and W[1]-hardness for the number of different item types. The combination of all our results gives an almost complete characterization of which parameters admit polynomial kernels, fixed-parameter tractability, and containment in XP. For non-existent tractability results, we present matching lower bounds like W[1]-hardness and para-NP-completeness.
   bibtex: null
 
-- title: From Undirected Phylogenetic Networks to Parsimonious Evolutionary Histories
-  published: false
-  release-date: 2026-12-31
-  first-publication: 2026
-  authors:
-    - first: Manuel
-      last: Lafond
-    - first: Kaari
-      last: Landry
-    - first: Jannik
-      last: Schestag
-    - first: Nadia
-      last: Tahiri
-  type: null
-  journal: null
-  volume: null
-  issue: null
-  pages: null
-  note: null
-  conference: null
-  conference-year: null
-  doi-identifier: null
-  doi-url: null
-  preprint-server: null
-  preprint-identifier: null
-  preprint-url: null
-  software-url: null
-  topics:
-    - Parameterized Complexity
-    - Orientation
-    - Phylogenetic Networks
-    - Parsimony
-  summary_lay: >-
-    Still to come
-  summary_lay_german: >-
-    Still to come
-  abstract: >
-    Phylogenetic networks represent complex evolutionary histories involving events such as hybridization and horizontal gene transfer. Such networks are, in principle, directed acyclic graphs, but several reconstruction methods leave some or all of their edges unoriented. We study parsimony as a criterion for choosing an orientation of an undirected phylogenetic network whose leaves carry a binary character. Motivated by Dollo parsimony, we seek an acyclic orientation and an extension of the leaf states that explain the character, using exactly one gain and at most \(\ell\) losses. We distinguish hardwired and softwired interpretations of gains and losses, allowing these to be combined independently.
-    <br />
-    We establish a complexity dichotomy between all such combinations of costs. For every combination involving softwired gains or softwired losses, the problem is NP-hard even when no losses are allowed and exactly one leaf has state 0. In particular, these variants are para-NP-hard when parameterizing by \(\ell\). When gains and losses are hardwired, the problem remains NP-hard when \(\ell\) is part of the input, but it is fixed-parameter tractable in \(\ell\). Specifically, we give an algorithm that constructs a solution in \(\mathcal{O}(4^\ell \ell n)\) time, where \(n\) is the number of vertices. Finally, for all four variants, we give a fixed-parameter algorithm parameterized by the network level \(k\), running in \(\mathcal{O}(64^k\cdot n^4)\) time. Altogether, our results establish a clear boundary of tractability for the orientability of networks based on parsimony.
-  bibtex: null
-
 - title: A Full Makespan-Minimization Trichotomy for Parameters Mantissa and Number of Machines
   published: false
-  release-date: 2026-12-31
-  first-publication: 2026
+  release-date: 2027-12-31
+  first-publication: 2027
   authors:
     - first: Matthias
       last: Bentert
@@ -153,6 +111,55 @@
   abstract: >
     We study the parameterized complexity of makespan minimization in different machine models under \(L\)-precision encoding. Here, each number \(n\) is represented by a pair \((a,e)\) such that \(n=a \cdot 2^e\). This encoding is more efficient than the usual binary encoding, which potentially makes problems computationally more challenging as the input size is smaller. The number \(a\) is called the mantissa, and the number \(k\) of bits required to encode \(a\) is called the mantissa precision. We study the complexity of makespan minimization with identical machines (P||Cmax), related machines (Q||Cmax), and unrelated machines (R||Cmax) when parameterized by the mantissa precision \(k\) of any processing time, the number \(m\) of machines, and the sum \(k+m\). We also investigate the settings where one of the two parameters is constant. We provide a complete trichotomy in terms of (i) fixed-parameter tractability, (ii) containment in XP and W[1]-hardness, and (iii) para-NP-hardness. Our main technical contributions are fixed-parameter tractability of Q||Cmax when parameterized by \(k+m\), fixed-parameter tractability of R||Cmax{} parameterized by \(k\) when \(m\) is a constant, and XNLP-completeness of P||Cmax when parameterized by \(k\). XNLP is a recently introduced subclass of XP. It is known that any XNLP-hard problem is also W[\(i\)]-hard for each constant \(i\). The fixed-parameter tractability for \(k+m\) improves upon a known XP algorithm for Q||Cmax.
   bibtex: null
+
+- title: From Undirected Phylogenetic Networks to Parsimonious Evolutionary Histories
+  published: true
+  release-date: 2027-06-18
+  first-publication: 2026
+  authors:
+    - first: Manuel
+      last: Lafond
+    - first: Kaari
+      last: Landry
+    - first: Jannik
+      last: Schestag
+    - first: Nadia
+      last: Tahiri
+  type: conference
+  journal: Proceedings of the 38th Annual Symposium on Combinatorial Pattern Matching (CPM 2027)
+  volume: null
+  issue: null
+  pages: null
+  note: null
+  conference: CPM
+  conference-year: 2027
+  doi-identifier: null
+  doi-url: null
+  preprint-server: null
+  preprint-identifier: null
+  preprint-url: null
+  software-url: null
+  topics:
+    - Parameterized Complexity
+    - Orientation
+    - Phylogenetic Networks
+    - Parsimony
+  summary_lay: >-
+    Still to come
+  summary_lay_german: >-
+    Still to come
+  abstract: >
+    Phylogenetic networks represent complex evolutionary histories involving events such as hybridization and horizontal gene transfer. Such networks are, in principle, directed acyclic graphs, but several reconstruction methods leave some or all of their edges unoriented. We study parsimony as a criterion for choosing an orientation of an undirected phylogenetic network whose leaves carry a binary character. Motivated by Dollo parsimony, we seek an acyclic orientation and an extension of the leaf states that explain the character, using exactly one gain and at most \(\ell\) losses. We distinguish hardwired and softwired interpretations of gains and losses, allowing these to be combined independently.
+    <br />
+    We establish a complexity dichotomy between all such combinations of costs. For every combination involving softwired gains or softwired losses, the problem is NP-hard even when no losses are allowed and exactly one leaf has state 0. In particular, these variants are para-NP-hard when parameterizing by \(\ell\). When gains and losses are hardwired, the problem remains NP-hard when \(\ell\) is part of the input, but it is fixed-parameter tractable in \(\ell\). Specifically, we give an algorithm that constructs a solution in \(\mathcal{O}(4^\ell \ell n)\) time, where \(n\) is the number of vertices. Finally, for all four variants, we give a fixed-parameter algorithm parameterized by the network level \(k\), running in \(\mathcal{O}(64^k\cdot n^4)\) time. Altogether, our results establish a clear boundary of tractability for the orientability of networks based on parsimony.
+  bibtex: >
+    @inproceedings{lafond2027parsimonyorientation,
+      title = {{From Undirected Phylogenetic Networks to Parsimonious Evolutionary Histories}},
+      author = {Manuel Lafond and Kaari Landry and Jannik Schestag and Nadia Tahiri},
+      booktitle = {Proceedings of the 52nd International Conference on Current Trends in Theory and Practice of Computer Science (SOFSEM 2027)},
+      year = {2027},
+      organization = {Schloss-Dagstuhl-Leibniz Zentrum f{\"u}r Informatik}
+    }
 
 - title: "ForestPD: Maximizing Phylogenetic Diversity Under Phylogenetic and Extinction Uncertainty"
   published: true
