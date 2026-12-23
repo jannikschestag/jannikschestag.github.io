@@ -166,7 +166,7 @@
     - first: Norbert
       last: Zeh
   type: conference
-  journal: null
+  journal: Accepted for presentation at the 31st Annual International Conference on Research in Computational Molecular Biology (RECOMB 2027)
   volume: null
   issue: null
   pages: null
@@ -191,11 +191,11 @@
     Phylogenetic diversity (PD) is a widely used measure that helps conservation biologists evaluate which taxa to prioritize, given a limited budget for conservation efforts. Algorithms for choosing a set of taxa that maximizes PD almost always focus on a single phylogenetic tree or network and assume that a taxon survives only if it is targeted by conservation efforts. Phylogenetic analyses, however, typically yield many plausible trees, such as samples from a Bayesian posterior, bootstrap replicates, or discordant gene trees, and the survival probability in the absence of conservation efforts can vary greatly between taxa. We study the problem of selecting, within a budget, a set of taxa that maximizes its expected PD across a collection of trees, given a conservation cost and an extinction probability for each taxon. To address this NP-hard problem, we introduce ForestPD, a Python software package implementing a novel exact algorithm whose running time is exponential only in the local discordance of the trees. The algorithm first splits the instance at bipartitions shared by all trees and computes an agreement forest for each part. The number of components \(k\) of the largest of these forests measures how much the trees disagree locally, and the algorithm runs in \(\mathcal{O}(2^k\cdot n\cdot t\cdot B^2)\) time for \(n\) taxa, \(t\) trees, and budget \(B\). Moreover, a single run yields optimal sets of taxa to conserve for every budget up to \(B\), which makes it possible to assess the trade-off between conservation budget and the resulting PD. Within seconds, it solves instances with \(10{,}000\) posterior trees of \(933\) threatened bird species, with extinction risks and conservation costs, showing that exact optimization over a full posterior is feasible in realistic conservation settings. It also solves an instance with \(18{,}720\) gene trees of wild tomato relatives, where the optimal set of accessions differs at every budget from that on the concatenated species tree. On simulated trees with limited local discordance, it solves instances with tens of thousands of taxa and up to \(1{,}000\) trees in seconds to minutes. The software is freely available at \url{https://github.com/nholtgrefe/forestpd}.
   bibtex: >
     @misc{holtgrefe2027ForestPD,
-    	title = {{ForestPD: Maximizing Phylogenetic Diversity Under Phylogenetic and Extinction Uncertainty}},
-    	author = {Holtgrefe, Niels and Schestag, Jannik and Zeh, Norbert},
-    	howpublished = {31st Annual International Conference on Research in Computational Molecular Biology (RECOMB 2027)},
-    	year = {2027},
-    	note = {Accepted for presentation}
+      title = {{ForestPD: Maximizing Phylogenetic Diversity Under Phylogenetic and Extinction Uncertainty}},
+      author = {Holtgrefe, Niels and Schestag, Jannik and Zeh, Norbert},
+      howpublished = {31st Annual International Conference on Research in Computational Molecular Biology (RECOMB 2027)},
+      year = {2027},
+      note = {Accepted for presentation}
     }
 
 - title: Ultrametric Network Phylogenetic Diversity and the Greedy Algorithm
