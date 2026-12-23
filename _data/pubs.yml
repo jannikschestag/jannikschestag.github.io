@@ -145,9 +145,9 @@
     - Phylogenetic Networks
     - Parsimony
   summary_lay: >-
-    Still to come
+    Evolutionary networks describe relationships between species, but the direction in which evolution occurred is often unknown and must be inferred from observed biological traits. This paper investigates how to reconstruct evolutionary histories in which a trait emerged only once and was subsequently lost as rarely as possible. We develop efficient algorithms for certain scenarios while demonstrating the computational difficulty of others.
   summary_lay_german: >-
-    Still to come
+    Evolutionäre Netzwerke beschreiben Verwandtschaftsbeziehungen zwischen Arten, doch die Richtung, in der die Evolution verlief, ist häufig unbekannt und muss anhand beobachteter biologischer Merkmale bestimmt werden. Diese Arbeit untersucht, wie sich Evolutionsgeschichten rekonstruieren lassen, in denen ein Merkmal nur einmal entstanden ist und anschließend möglichst selten verloren ging. Wir entwickeln effiziente Algorithmen für bestimmte Szenarien und zeigt die rechnerische Schwierigkeit anderer auf.
   abstract: >
     Phylogenetic networks represent complex evolutionary histories involving events such as hybridization and horizontal gene transfer. Such networks are, in principle, directed acyclic graphs, but several reconstruction methods leave some or all of their edges unoriented. We study parsimony as a criterion for choosing an orientation of an undirected phylogenetic network whose leaves carry a binary character. Motivated by Dollo parsimony, we seek an acyclic orientation and an extension of the leaf states that explain the character, using exactly one gain and at most \(\ell\) losses. We distinguish hardwired and softwired interpretations of gains and losses, allowing these to be combined independently.
     <br />
